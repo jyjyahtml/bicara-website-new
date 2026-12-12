@@ -1,0 +1,13 @@
+KEMAS KINI GAMBAR PROFIL TEMA DAN BANNER BICARA
+
+Pemetaan gambar berdasarkan arahan:
+Tema 1 – Kesihatan dan Kebersihan: gambar 4
+Tema 2 – Jati Diri, Perpaduan dan Kewarganegaraan: gambar 2
+Tema 3 – Budaya, Warisan dan Pelancongan: gambar 3
+Tema 4 – Alam Sekitar dan Kelestarian: gambar 5
+Tema 5 – Ekonomi, Keusahawanan dan Pengurusan Kewangan: gambar 1
+Tema 6 – Pendidikan dan Kerjaya: gambar 6
+Banner laman web: gambar 7 (BICARA – Dari Idea, Lahir Bicara)
+
+Fail imej disimpan menggunakan nama aset asal dalam folder assets.
+Oleh itu, pautan imej dalam HTML dikekalkan dan kandungan nota tidak diubah.

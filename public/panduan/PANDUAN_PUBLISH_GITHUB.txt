@@ -1,0 +1,22 @@
+PANDUAN PUBLISH WEBSITE BICARA
+
+PENTING:
+1. Ekstrak ZIP ini.
+2. Buka kandungan folder ini. Fail index.html mesti berada terus di root repository GitHub.
+3. Muat naik SEMUA kandungan di dalam folder ini (bukan folder induk sebagai satu folder bersarang).
+4. Pastikan folder assets berada sebaris dengan index.html.
+5. Dalam assets, pastikan video-simulasi-bicara.mp4 turut dimuat naik.
+6. Commit perubahan pada branch yang digunakan oleh GitHub Pages.
+7. Selepas deployment selesai, buka website dan buat hard refresh (Ctrl + Shift + R).
+
+Struktur yang betul:
+  index.html
+  assets/
+    video-simulasi-bicara.mp4
+    (imej, CSS, JS dan video lain)
+
+Pemain Video Simulasi menggunakan laluan:
+  ./assets/video-simulasi-bicara.mp4
+
+Video menggunakan kawalan Play/Pause, bunyi dan kelantangan. Ia tidak autoplay,
+tidak muted dan tidak loop.

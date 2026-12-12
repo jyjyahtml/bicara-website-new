@@ -1,0 +1,21 @@
+KEMAS KINI FORMULA BICARA
+
+Bahagian Formula kini mempunyai:
+1. Carta aliran bernombor 01 hingga 06: B → I → C → A → R → A.
+2. Setiap langkah dalam carta aliran boleh ditekan untuk membuka penerangan.
+3. Kad watak anime masih dikekalkan dan boleh ditekan seperti sebelumnya.
+4. Paparan terperinci memaparkan definisi dan fungsi, contoh kata kunci/frasa,
+   contoh ayat serta petua bagi setiap elemen.
+5. Butang Elemen sebelumnya dan Elemen seterusnya membolehkan pengguna bergerak
+   mengikut urutan formula tanpa keliru.
+6. Susun atur carta aliran berubah mengikut saiz skrin telefon, tablet dan komputer.
+
+Susunan:
+B — Beri Pendapat
+I — Idea Utama
+C — Contoh
+A — Alasan
+R — Rumusan
+A — Ayat Penghubung
+
+Nota: Ayat penghubung digunakan sepanjang penyampaian untuk mengaitkan idea.

@@ -1,0 +1,49 @@
+BICARA — PAKEJ WEBSITE TERKINI
+
+Cara menggunakan:
+1. Extract fail ZIP ini.
+2. Pastikan fail index.html dan folder assets berada dalam folder yang sama.
+3. Buka index.html menggunakan pelayar web atau Live Server dalam VS Code.
+
+Kemas kini Nota Bertema Tema 1:
+- Kandungan Nota_BICARA_Tema_1_Kesihatan_dan_Kebersihan dimasukkan ke dalam laman Nota Bertema.
+- Mengandungi pengenalan tema, kosa kata penting, lima soalan, lima isi bagi setiap soalan, huraian, contoh, dan pengembangan lengkap Formula BICARA.
+- Nota dipaparkan melalui tab Soalan 1 hingga Soalan 5.
+- Setiap isi boleh dibuka untuk melihat contoh B, I, C, A, R dan A.
+- Frasa menghubungkan giliran bercakap dimasukkan bagi setiap soalan.
+- Kandungan tema lain, navigasi dan bahagian website yang lain dikekalkan.
+
+
+KEMAS KINI PROFIL TEMA 1:
+Ilustrasi Kesihatan dan Kebersihan yang baharu telah dipasang pada kad Tema 1.
+Pastikan folder assets dikekalkan bersama index.html.
+
+
+KEMAS KINI TEMA 2:
+- Kad Tema 2 menggunakan gambar profil baharu: assets/profil-tema-2-jati-diri.jpeg
+- Tajuk: Jati Diri, Perpaduan dan Kewarganegaraan.
+- Kandungan nota diambil daripada dokumen Nota_BICARA_Tema_2_Penanda_Alasan_Dikemaskini.
+- Tiga soalan disediakan; setiap soalan mengandungi lima isi mengikut giliran calon dan enam langkah Formula BICARA.
+- Pilih kad Tema 2 > Teroka nota, kemudian pilih Soalan 1, 2 atau 3.
+
+
+KEMAS KINI TEMA 1 (VERSI TERKINI):
+- Kandungan Nota Tema 1 digantikan sepenuhnya berdasarkan dokumen tema 1.docx yang dibekalkan.
+- Mengandungi 6 soalan, setiap satu dengan 5 isi calon dan pengembangan penuh enam langkah Formula BICARA.
+- Tema 2, ilustrasi profil dan susun atur laman lain dikekalkan.
+
+
+KEMAS KINI TEMA 2 (VERSI TERKINI):
+- Kandungan Nota Tema 2 digantikan berdasarkan dokumen tema 2.docx yang dibekalkan.
+- Mengandungi 7 soalan, setiap satu dengan 5 isi calon dan huraian lengkap enam langkah Formula BICARA.
+- Nota Tema 1 yang telah dikemas kini sebelum ini dikekalkan.
+
+
+KEMAS KINI TEMA 3:
+- Tema 3 telah ditukar kepada 'Budaya, Warisan dan Pelancongan'.
+- Nota Tema 3 menggunakan kandungan daripada dokumen tema 3.docx: 8 soalan, 40 isi calon dan 240 bahagian huraian Formula BICARA.
+- Dua imej profil pelajar (perempuan dan lelaki) dihasilkan daripada gambar rujukan yang dibekalkan dan dipaparkan pada kad Tema 3.
+- Tema 1 dan Tema 2 dikekalkan.
+
+KEMAS KINI PAPARAN TEMA 3:
+Gambar profil pelajar perempuan dan lelaki kini menggunakan paparan contain supaya keseluruhan ilustrasi kelihatan tanpa dipotong.

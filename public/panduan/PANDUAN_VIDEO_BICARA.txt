@@ -1,0 +1,31 @@
+BICARA — PANDUAN VIDEO BAHARU
+
+Empat video yang diberikan telah dimasukkan ke dalam website:
+
+A. VIDEO SIMULASI
+- Fail: assets/simulasi-bicara-bicara.mp4
+- Video berdurasi kira-kira 1 minit 30 saat dipaparkan dalam bahagian Video Simulasi.
+- Pemain video mempunyai kawalan play/pause, audio dan skrin penuh yang disediakan oleh pelayar.
+
+B. TIGA VIDEO DI LAMAN UTAMA
+1. Menjana Idea
+   Fail: assets/video-menjana-idea.mp4
+   Penerangan: Membantu murid mengenal pasti dan menjana idea berdasarkan soalan atau tajuk yang diberikan.
+2. Mengembangkan Isi
+   Fail: assets/video-mengembangkan-isi.mp4
+   Penerangan: Membimbing murid menghuraikan pendapat dengan isi utama, contoh, alasan dan rumusan yang sesuai.
+3. Meningkatkan Keyakinan
+   Fail: assets/video-meningkatkan-keyakinan.mp4
+   Penerangan: Melatih murid bertutur dengan lebih lancar, tersusun dan yakin tanpa perlu menghafal karangan.
+
+CARA KEMAS KINI WEBSITE YANG TELAH DITERBITKAN
+1. Muat turun dan ekstrak ZIP.
+2. Gantikan fail website di repositori GitHub dengan kandungan folder BICARA_Website_Lengkap yang baharu.
+3. Pastikan folder assets dimuat naik bersama index.html. Jangan muat naik index.html sahaja kerana video disimpan dalam assets.
+4. Commit dan push perubahan ke repositori.
+5. Tunggu proses penerbitan selesai, kemudian muat semula laman web (Ctrl + F5).
+
+Nota:
+- Video tidak dimainkan secara automatik. Pengguna perlu menekan butang play.
+- Video di Laman Utama dipaparkan di dalam tiga kad manfaat pembelajaran.
+- Video Simulasi menggunakan fail video pertama yang dimuat naik.

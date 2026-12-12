@@ -1,0 +1,25 @@
+BICARA — VERSI ULTRA WOW
+
+Kandungan asal dan aset website dikekalkan. Versi ini menaik taraf lapisan visual dan interaksi:
+1. Progress bar neon yang mengikuti pergerakan skrol.
+2. Penunjuk penerokaan yang memaparkan bahagian website semasa.
+3. Latar zarah cahaya animasi yang ringan.
+4. Aura kursor dan spotlight untuk desktop.
+5. Efek 3D tilt dan pantulan cahaya pada kad.
+6. Animasi kemunculan bertingkat semasa skrol.
+7. Butang dengan gerakan magnetik dan efek ripple.
+8. Letupan bintang apabila elemen interaktif ditekan.
+9. Banner dengan animasi kemunculan sinematik.
+10. Header kaca dinamik dan penanda navigasi aktif.
+
+CARA KEMAS KINI GITHUB:
+- Ekstrak ZIP ini.
+- Gantikan fail projek lama dengan kandungan folder BICARA_Website_Lengkap.
+- Pastikan folder assets dimuat naik bersama index.html.
+- Jalankan:
+  git add .
+  git commit -m "Naik taraf BICARA Ultra Wow"
+  git push origin main
+- Selepas GitHub Actions berjaya, buka website dan tekan Ctrl + F5.
+
+Nota: Efek kursor dan tilt dioptimumkan untuk desktop. Animasi menghormati tetapan Reduce Motion peranti.

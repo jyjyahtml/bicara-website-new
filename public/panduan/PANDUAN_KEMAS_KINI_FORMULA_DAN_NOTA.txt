@@ -1,0 +1,28 @@
+BICARA — INOVASI FORMULA & NOTA BERTEMA
+
+Kemas kini ini mengekalkan kandungan, imej, pautan dan fungsi website versi ULTRA WOW sebelumnya, kemudian menambah baik dua bahagian:
+
+1. FORMULA BICARA
+- Carta alir tidak lagi dipaparkan sebagai enam kotak bersambung.
+- Digantikan dengan peta perjalanan beralun berbentuk laluan bercahaya.
+- Enam titik langkah disusun secara berurutan: B → I → C → A → R → A.
+- Setiap titik boleh ditekan untuk membuka penerangan watak formula.
+- Reka bentuk responsif untuk desktop dan telefon.
+
+2. NOTA BERTEMA
+- Enam tema dipaparkan sebagai kad pintu masuk.
+- Tekan butang atau ruang kad untuk memasuki tema.
+- Tema 1, 2 dan 3 mengekalkan ruang nota terperinci, tab soalan dan huraian Formula BICARA yang sedia ada.
+- Tema 4, 5 dan 6 kini mempunyai ruang nota khusus dalam laman yang sama, bukan tetingkap pop-up ringkas.
+- Ruang tema 4–6 mempunyai tiga tab: Gambaran Tema, Bank Isi dan Huraian, serta Frasa BICARA.
+- Setiap isi boleh dibuka satu demi satu untuk membaca huraian dan contoh.
+- Butang kembali membawa pengguna ke galeri enam tema.
+
+CARA MEMASANG
+1. Muat turun dan ekstrak ZIP.
+2. Gantikan fail projek website lama dengan kandungan folder BICARA_Website_Lengkap.
+3. Pastikan folder assets dimuat naik bersama index.html.
+4. Commit dan push ke GitHub seperti biasa.
+5. Selepas deploy, tekan Ctrl + F5 untuk memuat semula cache.
+
+Nota: Kandungan nota sedia ada dikekalkan. Kemas kini ini mengubah reka bentuk carta alir dan cara pengguna meneroka nota, bukan menukar fakta atau isi nota.

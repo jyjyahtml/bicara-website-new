@@ -1,0 +1,33 @@
+PANDUAN — WEBSITE BICARA LENGKAP (TEMA 1 HINGGA TEMA 6)
+
+Pakej ini ialah keseluruhan website BICARA, bukan fail tambahan berasingan.
+Ia mengandungi index.html terkini dan semua aset website asal, termasuk aset
+Formula BICARA, banner, profil Tema 1–6 dan fail panduan sedia ada.
+
+CARA GANTIKAN WEBSITE DI KOMPUTER:
+1. Ekstrak ZIP ini.
+2. Buka folder BICARA_Website_Lengkap dalam VS Code.
+3. Pastikan index.html dan folder assets berada pada aras folder yang sama.
+4. Uji index.html menggunakan Live Server.
+5. Jika paparan betul, salin kandungan folder BICARA_Website_Lengkap ini ke
+   folder repositori GitHub bicara-website yang sedang digunakan.
+6. Pilih gabung/replace jika diminta. Jangan padam fail aset yang masih diperlukan.
+7. Dalam Terminal pada folder repositori, jalankan:
+      git status
+      git add .
+      git commit -m "Kemaskini keseluruhan website BICARA Tema 1 hingga 6"
+      git push origin main
+8. Tunggu GitHub Actions / Pages build and deployment selesai dengan tanda hijau.
+9. Buka URL GitHub Pages dan tekan Ctrl+F5.
+
+KANDUNGAN NOTA BERTEMA:
+- Tema 1: Kesihatan dan Kebersihan
+- Tema 2: Jati Diri, Perpaduan dan Kewarganegaraan
+- Tema 3: Budaya, Warisan dan Pelancongan
+- Tema 4: Alam Sekitar dan Kelestarian
+- Tema 5: Ekonomi, Keusahawanan dan Pengurusan Kewangan
+- Tema 6: Pendidikan dan Kerjaya
+
+Nota Tema 4–6 telah dimasukkan dalam halaman Nota Bertema. Kad tema mempunyai
+butang Teroka nota untuk membuka kandungan nota. Navigasi utama dan bahagian
+lain website dikekalkan daripada versi HTML yang dikemas kini.

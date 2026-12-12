@@ -1,0 +1,9 @@
+BICARA – KEMAS KINI NOTA TEMA 1
+
+1. Ekstrak keseluruhan folder BICARA_Website_Lengkap.
+2. Pastikan folder assets berada bersama index.html.
+3. Buka index.html melalui Live Server atau pelayar web.
+4. Pergi ke Nota Bertema dan pilih "Kesihatan dan Kebersihan".
+
+Nota Tema 1 ini menggunakan dokumen Nota_BICARA_Tema_1_Penanda_Alasan_Dikemaskini.
+Kandungan disusun kepada lima soalan, lima isi/giliran calon bagi setiap soalan dan enam langkah Formula BICARA.
