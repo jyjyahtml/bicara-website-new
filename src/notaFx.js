@@ -43,6 +43,8 @@ body.site-fx .health-panel-head > :not(.nx-art):not(.nx-ghost):not(.nx-spark):no
 body.site-fx .health-kicker{display:inline-flex!important;padding:6px 14px!important;border-radius:999px;background:rgba(255,255,255,.2)!important;
   color:#fff!important;font-family:var(--font-display)!important;font-weight:800!important;letter-spacing:.1em!important;border:1px solid rgba(255,255,255,.4)}
 body.site-fx .health-panel-head h3{color:#fff!important;font-size:clamp(28px,3.6vw,44px)!important;line-height:1.05!important;margin:12px 0 8px!important;text-shadow:0 3px 0 rgba(0,0,0,.15)}
+/* Ayat di bawah tajuk isi & contoh ayat penghubung dibuang di semua tema */
+body.site-fx .health-point-detail,body.site-fx .health-phrases{display:none!important}
 /* Perenggan di bawah tajuk tema dibuang supaya semua tema seragam */
 body.site-fx .health-panel-head p{display:none!important}
 body.site-fx .health-panel-head .health-close{position:relative;z-index:3}
