@@ -6,7 +6,7 @@ const CAST = [
   { k: 'I', img: 'anime-I', c: '#f0a81c', w: '205%', y: '-2%' },
   { k: 'C', img: 'anime-C', c: '#1f62dc', w: '200%', y: '-3%' },
   { k: 'A', img: 'anime-A1-hero', c: '#a823b8', w: '230%', y: '-6%' },
-  { k: 'R', img: 'anime-R', c: '#f5c623', w: '200%', y: '-3%' },
+  { k: 'R', img: 'anime-R', c: '#f07a1a', w: '200%', y: '-3%' },
   { k: 'A', img: 'anime-A2', c: '#12a04a', w: '240%', y: '-5%' },
 ];
 

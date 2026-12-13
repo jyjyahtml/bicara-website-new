@@ -7,7 +7,7 @@ const THEMES = {
   I: { a: '#f0a81c', b: '#fff0a0', d: '#a86a04', ink: '#1d2470', glow: 'rgba(240,170,30,.6)' },   // jubah emas
   C: { a: '#1f62dc', b: '#8fd8ff', d: '#13308c', ink: '#ffffff', glow: 'rgba(40,110,230,.55)' },  // jubah biru
   A1: { a: '#a823b8', b: '#dd8cff', d: '#5c1080', ink: '#ffffff', glow: 'rgba(170,40,190,.55)' }, // jubah ungu
-  R: { a: '#f5c623', b: '#fff5a8', d: '#c08308', ink: '#1d2470', glow: 'rgba(245,200,40,.6)' },   // jubah kuning emas
+  R: { a: '#f07a1a', b: '#ffc46b', d: '#a8480a', ink: '#ffffff', glow: 'rgba(240,122,26,.55)' },   // jubah oren
   A2: { a: '#12a04a', b: '#a6f56a', d: '#09662f', ink: '#ffffff', glow: 'rgba(20,170,80,.55)' },  // jubah hijau
 };
 

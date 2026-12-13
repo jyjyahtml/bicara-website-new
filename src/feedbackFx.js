@@ -80,7 +80,7 @@ body.site-fx .feedback-heading h2 em.fb-wavy{background:none!important;-webkit-t
 .fb-progress-top{display:flex;justify-content:space-between;align-items:center;font-family:var(--font-display);font-weight:800;font-size:14px;color:#0a2160;margin-bottom:10px}
 .fb-progress-top b{color:#1fa86e}
 .fb-track{position:relative;height:12px;border-radius:999px;background:#e3ebf8;overflow:visible}
-.fb-fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:999px;background:linear-gradient(90deg,#d8182a,#f0a81c,#1f62dc,#a823b8,#f5c623,#12a04a);background-size:300% 100%;
+.fb-fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:999px;background:linear-gradient(90deg,#d8182a,#f0a81c,#1f62dc,#a823b8,#f07a1a,#12a04a);background-size:300% 100%;
   transition:width .6s cubic-bezier(.3,1.4,.5,1);animation:fbFlow 4s linear infinite}
 .fb-rocket{position:absolute;top:50%;left:0;translate:-50% -55%;font-size:26px;transition:left .6s cubic-bezier(.3,1.4,.5,1);filter:drop-shadow(0 3px 3px rgba(0,0,0,.25));animation:fbShake2 .4s ease-in-out infinite}
 .fb-steps{display:flex;justify-content:space-between;margin-top:8px;font-size:12px;font-weight:800;color:#8a99bd}

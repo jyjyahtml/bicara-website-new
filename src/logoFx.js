@@ -7,7 +7,7 @@ const BARS = [
   { l: 'I', w: 'Idea Utama', c: '#f0a81c', d: '#a86a04', ink: '#1d2470' },
   { l: 'C', w: 'Contoh', c: '#1f62dc', d: '#13308c', ink: '#fff' },
   { l: 'A', w: 'Alasan', c: '#a823b8', d: '#5c1080', ink: '#fff' },
-  { l: 'R', w: 'Rumusan', c: '#f5c623', d: '#c08308', ink: '#1d2470' },
+  { l: 'R', w: 'Rumusan', c: '#f07a1a', d: '#a8480a', ink: '#fff' },
   { l: 'A', w: 'Ayat Penghubung', c: '#12a04a', d: '#09662f', ink: '#fff' },
 ];
 

@@ -255,7 +255,7 @@ export function setupLatihanFx() {
   if (scroll && !sec.querySelector('.lx-team')) {
     const team = [
       ['B', 'anime-B-hero', '#d8182a', '200%', '-4%'], ['I', 'anime-I', '#f0a81c', '205%', '-2%'], ['C', 'anime-C', '#1f62dc', '200%', '-3%'],
-      ['A', 'anime-A1-hero', '#a823b8', '230%', '-6%'], ['R', 'anime-R', '#f5c623', '200%', '-3%'], ['A', 'anime-A2', '#12a04a', '240%', '-5%'],
+      ['A', 'anime-A1-hero', '#a823b8', '230%', '-6%'], ['R', 'anime-R', '#f07a1a', '200%', '-3%'], ['A', 'anime-A2', '#12a04a', '240%', '-5%'],
     ];
     scroll.insertAdjacentHTML('afterend', `<div class="lx-team"><span>✦ PASUKAN PENGEMBARA BICARA ✦</span><div class="lx-team-row">${team.map((t, n) => `<span class="lx-av" style="--c:${t[2]};--w:${t[3]};--y:${t[4]};--n:${n}"><i><img src="assets/${t[1]}.webp" alt=""></i><b>${t[0]}</b></span>`).join('')}</div></div>`);
   }

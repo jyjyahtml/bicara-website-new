@@ -9,7 +9,7 @@ const THEMES = [
   { c: '#e8a600', e: '💰' },
   { c: '#2f6ff0', e: '🎓' },
 ];
-const BICARA = ['#d8182a', '#f0a81c', '#1f62dc', '#a823b8', '#f5c623', '#12a04a'];
+const BICARA = ['#d8182a', '#f0a81c', '#1f62dc', '#a823b8', '#f07a1a', '#12a04a'];
 const CALON = { A: '#ff4757', B: '#f0a81c', C: '#22b8ff', D: '#a970ff', E: '#1fd18a', F: '#ff8f3a' };
 
 const CSS = `
@@ -104,7 +104,7 @@ body.site-fx .health-step{--c:#1f62dc;border-radius:16px!important;border:0!impo
 ${BICARA.map((c, i) => `body.site-fx .health-step:nth-child(${i + 1}){--c:${c};animation-delay:${(i * 0.06).toFixed(2)}s!important}`).join('\n')}
 body.site-fx .health-step-letter{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 45%,#fff),var(--c))!important;color:#fff!important;border-radius:12px!important;
   font-family:var(--font-display)!important;font-weight:800!important;box-shadow:0 3px 0 color-mix(in srgb,var(--c) 60%,#000)!important}
-body.site-fx .health-step:nth-child(2) .health-step-letter,body.site-fx .health-step:nth-child(5) .health-step-letter{color:#1d2470!important}
+body.site-fx .health-step:nth-child(2) .health-step-letter{color:#1d2470!important}
 body.site-fx .health-step b{color:color-mix(in srgb,var(--c) 70%,#0a2160)!important;font-family:var(--font-display)}
 
 body.site-fx .health-phrases{border-radius:24px!important;border:2px dashed color-mix(in srgb,var(--t) 35%,#fff)!important;background:color-mix(in srgb,var(--t) 5%,#fff)!important;
