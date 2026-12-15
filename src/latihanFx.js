@@ -222,10 +222,6 @@ export function setupLatihanFx() {
 
   map.querySelectorAll('.world-zone-button').forEach((b) => b.style.setProperty('--z', ZONES[b.dataset.world] || '#2f6ff0'));
 
-  const hint = document.createElement('div');
-  hint.className = 'lx-hint';
-  hint.innerHTML = '<i aria-hidden="true">👆</i> Tekan wilayah untuk mula!';
-  map.appendChild(hint);
 
   const panel = sec.querySelector('.world-bottom-panel');
   map.addEventListener('click', (e) => {
@@ -233,7 +229,6 @@ export function setupLatihanFx() {
     if (!btn) return;
     const key = btn.classList.contains('world-castle-button') ? 'castle' : btn.dataset.world;
     const color = ZONES[key] || '#2f6ff0';
-    hint.classList.add('gone');
     map.querySelectorAll('.lx-pin').forEach((n) => n.remove());
     if (btn.classList.contains('world-zone-button')) btn.insertAdjacentHTML('beforeend', '<span class="lx-pin" aria-hidden="true">📍</span>');
     if (panel) {
