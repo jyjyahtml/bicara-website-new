@@ -301,7 +301,7 @@ function setupNota() {
   });
 }
 
-export function confetti(x, y) {
+function confetti(x, y) {
   const colors = ['#ffc21a', '#ff4757', '#22b8ff', '#1fd18a', '#a970ff', '#ff8f3a'];
   for (let i = 0; i < 36; i += 1) {
     const c = document.createElement('span');
