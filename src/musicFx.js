@@ -76,6 +76,7 @@ export function setupMusicFx() {
   let wanted = pref !== 'off'; // pengguna mahu muzik
   let started = false; // sudah ada interaksi pengguna
   let ducked = false; // video sedang dimainkan
+  let talking = false; // ucapan selamat datang sedang berbunyi
 
   const label = () => {
     const on = wanted;
@@ -171,7 +172,7 @@ export function setupMusicFx() {
     master.gain.linearRampToValueAtTime(v, now + sec);
   };
 
-  const shouldPlay = () => wanted && started && !ducked && !document.hidden;
+  const shouldPlay = () => wanted && started && !ducked && !talking && !document.hidden;
 
   const update = () => {
     label();
@@ -225,6 +226,7 @@ export function setupMusicFx() {
     if (e.target && e.target.tagName === 'VIDEO') checkVideos();
   }, true));
   document.addEventListener('visibilitychange', update);
+  window.addEventListener('bicara:duck', (e) => { talking = !!e.detail; update(); });
 
   label();
 }

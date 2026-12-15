@@ -11,6 +11,7 @@ import { setupLatihanFx } from './latihanFx';
 import { setupFeedbackFx } from './feedbackFx';
 import { setupHelpFx } from './helpFx';
 import { setupMusicFx } from './musicFx';
+import { setupHeroMicFx } from './heroMicFx';
 
 export default function App() {
   const mountRef = useRef(null);
@@ -35,6 +36,7 @@ export default function App() {
     setupFeedbackFx();
     setupHelpFx();
     setupMusicFx();
+    setupHeroMicFx();
     setupFormulaFx(root);
     setupPageMode(root);
 
