@@ -6,6 +6,29 @@ const ZONES = {
 };
 
 const CSS = `
+
+body.site-fx #latihan .heading{position:relative}
+body.site-fx .lx-info-wrap{display:flex;justify-content:center;margin-top:10px;position:relative;z-index:30}
+body.site-fx .lx-info-btn{display:inline-flex;align-items:center;gap:7px;padding:6px 14px 6px 8px;border-radius:999px;border:2px solid #ffc21a;
+  background:linear-gradient(180deg,#fff8dc,#ffe9a3);color:#6b4500;font:800 13px/1 'Nunito',sans-serif;cursor:pointer;
+  box-shadow:0 4px 0 #d89b00,0 8px 16px rgba(216,155,0,.25);transition:transform .2s,box-shadow .2s}
+body.site-fx .lx-info-btn i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#2f6ff0;color:#fff;font:900 14px/1 Georgia,serif;font-style:italic}
+body.site-fx .lx-info-btn:hover{transform:translateY(-2px)}
+body.site-fx .lx-info-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #d89b00}
+body.site-fx .lx-info-btn:focus-visible{outline:3px solid #2f6ff0;outline-offset:3px}
+body.site-fx .lx-info-pop{position:absolute;top:calc(100% + 12px);left:50%;width:min(560px,92vw);transform:translate(-50%,-8px) scale(.97);opacity:0;visibility:hidden;
+  background:#fff;border:3px solid #ffc21a;border-radius:20px;padding:18px 20px 16px;text-align:left;color:#1d2a4d;
+  box-shadow:0 24px 50px rgba(6,20,61,.3);transition:opacity .22s,transform .22s,visibility .22s}
+body.site-fx .lx-info-pop:before{content:"";position:absolute;top:-10px;left:50%;width:16px;height:16px;background:#fff;border-left:3px solid #ffc21a;border-top:3px solid #ffc21a;transform:translateX(-50%) rotate(45deg)}
+body.site-fx .lx-info-wrap.open .lx-info-pop{opacity:1;visibility:visible;transform:translate(-50%,0) scale(1)}
+body.site-fx .lx-info-pop h3{margin:0 30px 10px 0;font:800 17px/1.25 'Baloo 2',sans-serif;color:#163f9e}
+body.site-fx .lx-info-pop ol{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:8px}
+body.site-fx .lx-info-pop li{counter-increment:s;position:relative;padding:8px 10px 8px 40px;border-radius:12px;background:#f3f7ff;font:600 13.5px/1.45 'Nunito',sans-serif}
+body.site-fx .lx-info-pop li:before{content:counter(s);position:absolute;left:9px;top:8px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
+  background:var(--c,#2f6ff0);color:#fff;font:800 12px/1 'Nunito',sans-serif}
+body.site-fx .lx-info-pop li small{display:block;color:#5b6787;font-weight:600;font-size:12.5px}
+body.site-fx .lx-info-x{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:50%;border:0;background:#eef2fb;color:#163f9e;font:800 16px/1 sans-serif;cursor:pointer}
+body.site-fx .lx-info-x:hover{background:#dfe7fb}
 body.site-fx #latihan .heading > p{max-width:48ch}
 body.site-fx .bicara-world-shell{border-radius:30px!important;border:4px solid #ffc21a!important;overflow:hidden;
   box-shadow:0 30px 70px rgba(6,20,61,.35),0 0 0 8px rgba(255,194,26,.15)!important;animation:lxShell 3.4s ease-in-out infinite}
@@ -174,6 +197,28 @@ export function setupLatihanFx() {
 
   const intro = sec.querySelector('.heading > p');
   if (intro) intro.textContent = 'Pilih wilayah, sahut cabaran dan takluki Istana Juara!';
+
+  // Butang info: sumber adaptasi soalan
+  if (intro && !sec.querySelector('.lx-info-wrap')) {
+    const SRC = [
+      ['Ujian Bertutur BM Kertas 3 – Berkumpulan (Set 2)', ''],
+      ['Ujian Bertutur BM SPM Kertas 3 – Ujian Bertutur Lisan Individu', ''],
+      ['Modul Kompilasi Bijak Bertutur (PerkasaSPM)', 'MPSM Perak'],
+      ['Modul Kompilasi Latihan Ujian Bertutur Berpandukan Tema Buku Teks Bahasa Melayu Tingkatan 4 &amp; 5', 'Pejabat Pendidikan Daerah Tawau, Januari 2022'],
+      ['Soalan KBAT Ujian Kemahiran Bertutur', 'Asnah Ismail, SMKKB, Pulau Pinang'],
+    ];
+    const cols = ['#d8182a', '#f0a81c', '#1f62dc', '#a823b8', '#12a04a'];
+    intro.insertAdjacentHTML('afterend', `<div class="lx-info-wrap"><button type="button" class="lx-info-btn" aria-expanded="false" aria-controls="lxInfoPop"><i aria-hidden="true">i</i>Info</button>`
+      + `<div class="lx-info-pop" id="lxInfoPop" role="dialog" aria-label="Adaptasi Soalan Latihan dan Kuiz"><button type="button" class="lx-info-x" aria-label="Tutup">✕</button>`
+      + `<h3>📚 Adaptasi Soalan Latihan dan Kuiz</h3><ol>${SRC.map((x, i) => `<li style="--c:${cols[i]}">${x[0]}${x[1] ? `<small>${x[1]}</small>` : ''}</li>`).join('')}</ol></div></div>`);
+    const wrap = sec.querySelector('.lx-info-wrap');
+    const ib = wrap.querySelector('.lx-info-btn');
+    const setOpen = (o) => { wrap.classList.toggle('open', o); ib.setAttribute('aria-expanded', String(o)); };
+    ib.addEventListener('click', (e) => { e.stopPropagation(); setOpen(!wrap.classList.contains('open')); });
+    wrap.querySelector('.lx-info-x').addEventListener('click', () => { setOpen(false); ib.focus(); });
+    document.addEventListener('click', (e) => { if (!wrap.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && wrap.classList.contains('open')) { setOpen(false); ib.focus(); } });
+  }
 
   map.querySelectorAll('.world-zone-button').forEach((b) => b.style.setProperty('--z', ZONES[b.dataset.world] || '#2f6ff0'));
 
