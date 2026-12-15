@@ -9,6 +9,7 @@ import { setupNotaFx } from './notaFx';
 import { setupVideoFx } from './videoFx';
 import { setupLatihanFx } from './latihanFx';
 import { setupFeedbackFx } from './feedbackFx';
+import { setupHelpFx } from './helpFx';
 
 export default function App() {
   const mountRef = useRef(null);
@@ -31,6 +32,7 @@ export default function App() {
     setupVideoFx();
     setupLatihanFx();
     setupFeedbackFx();
+    setupHelpFx();
     setupFormulaFx(root);
     setupPageMode(root);
 
