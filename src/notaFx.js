@@ -120,6 +120,7 @@ ${[1, 2, 3, 4, 5, 6].map((n) => `body.site-fx .health-phrase:nth-of-type(${n}){a
 
 /* ===== Lebih gempak: halaman pilihan tema ===== */
 body.site-fx #nota .heading > p{max-width:44ch}
+body.site-fx #nota .heading > p.nx-dskp{margin:6px auto 0!important;font-size:13.5px!important;font-weight:700;color:#5a6b94!important;letter-spacing:.01em}
 .nx-ticker{position:relative;overflow:hidden;margin:-6px auto 30px;max-width:1100px;padding:10px 0;border-radius:999px;
   background:linear-gradient(90deg,#0a2160,#163f9e,#0a2160);box-shadow:0 10px 24px rgba(10,33,96,.25),inset 0 0 0 2px rgba(255,213,74,.35);
   -webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
@@ -282,6 +283,9 @@ export function setupNotaFx() {
   const NAMES = cards.map((c) => (c.querySelector('h3') || {}).textContent || '');
   const intro = nota.querySelector('.heading > p');
   if (intro) intro.textContent = 'Pilih satu tema dan teroka nota lengkap bersama Formula BICARA.';
+  if (intro && !nota.querySelector('.nx-dskp')) {
+    intro.insertAdjacentHTML('afterend', '<p class="nx-dskp">Tema DSKP Tingkatan 4 dan Tingkatan 5.</p>');
+  }
 
   cards.forEach((card, i) => {
     if (!card.querySelector('.nx-glare')) card.insertAdjacentHTML('beforeend', '<span class="nx-glare" aria-hidden="true"></span>');
