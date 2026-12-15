@@ -10,6 +10,7 @@ import { setupVideoFx } from './videoFx';
 import { setupLatihanFx } from './latihanFx';
 import { setupFeedbackFx } from './feedbackFx';
 import { setupHelpFx } from './helpFx';
+import { setupMusicFx } from './musicFx';
 
 export default function App() {
   const mountRef = useRef(null);
@@ -33,6 +34,7 @@ export default function App() {
     setupLatihanFx();
     setupFeedbackFx();
     setupHelpFx();
+    setupMusicFx();
     setupFormulaFx(root);
     setupPageMode(root);
 
