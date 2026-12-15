@@ -11,6 +11,15 @@
     <title>BICARA | Dari Idea, Lahir Bicara</title>
   </head>
   <body>
+    <!-- Netlify Forms: borang tersembunyi supaya Netlify mengesan borang "maklum-balas" semasa binaan -->
+    <form name="maklum-balas" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="nama" />
+      <input type="text" name="kelas" />
+      <input type="text" name="penilaian" />
+      <textarea name="cadangan"></textarea>
+      <input type="text" name="bot-field" />
+    </form>
+
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

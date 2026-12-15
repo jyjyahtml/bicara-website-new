@@ -1,3 +1,4 @@
+import { confetti } from './siteFx';
 // Maklum Balas: watak B dengan pembesar suara, penilaian emoji, pembilang aksara,
 // dan kad "Terima kasih!" selepas berjaya dihantar. Penghantaran ke Google Sheets tidak diubah.
 
@@ -187,6 +188,43 @@ export function setupFeedbackFx() {
       rate.querySelector('.fb-opt').focus();
     }, true);
   }
+
+  // Hantar ke Netlify Forms (menggantikan Google Apps Script). Berjalan selepas semakan di atas.
+  document.addEventListener('submit', async (e) => {
+    if (e.target !== form) return;
+    let inFrame = false;
+    try { inFrame = window.self !== window.top; } catch (err) { inFrame = true; }
+    if (inFrame || !select || !select.value) return; // pengendali di atas sudah uruskan
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    const st = document.getElementById('feedbackStatus');
+    const btn = form.querySelector('.feedback-submit');
+    const val = (id) => ((document.getElementById(id) || {}).value || '').trim();
+    const body = new URLSearchParams({
+      'form-name': 'maklum-balas',
+      nama: val('feedbackName'),
+      kelas: val('feedbackClass'),
+      penilaian: select.value,
+      cadangan: val('feedbackMessage'),
+      'bot-field': '',
+    });
+    if (st) { st.style.color = ''; st.textContent = 'Menghantar maklum balas…'; }
+    if (btn) { btn.disabled = true; btn.classList.remove('launch'); void btn.offsetWidth; btn.classList.add('launch'); }
+    try {
+      const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && btn) {
+        const r = btn.getBoundingClientRect();
+        confetti(r.left + r.width / 2, r.top + r.height / 2);
+      }
+      form.reset();
+      if (st) st.textContent = 'Maklum balas anda telah dihantar. Terima kasih.';
+    } catch (err) {
+      if (st) { st.style.color = '#c0392b'; st.textContent = '⚠ Maklum balas belum dapat dihantar. Sila semak sambungan internet dan cuba lagi.'; }
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  }, true);
 
   // Pembilang aksara
   const msg = document.getElementById('feedbackMessage');
