@@ -5,7 +5,7 @@ const STEPS = [
   { id: 'formula', i: '✨', c: '#ff4757', t: 'Formula', d: 'Tekan setiap watak B, I, C, A, R, A untuk melihat definisi, kata kunci dan contoh ayat. Ikuti carta alir dari langkah 01 hingga 06.' },
   { id: 'nota', i: '📘', c: '#22b8ff', t: 'Nota Bertema', d: 'Pilih satu daripada enam tema DSKP, pilih soalan, kemudian tekan "Lihat contoh Formula BICARA" pada setiap isi calon.' },
   { id: 'video', i: '🎬', c: '#a970ff', t: 'Video Simulasi', d: 'Tonton simulasi perbincangan. Tekan "Hidupkan bunyi" dan perhatikan susunan idea serta gaya yang yakin.' },
-  { id: 'latihan', i: '🎮', c: '#1fd18a', t: 'Latihan dan Kuiz', d: 'Teroka wilayah pada peta, kemudian tekan "Main Sekarang" untuk berlatih bertutur dalam permainan BICARA. Permainan dibuka dalam tab baharu. Untuk kembali ke laman web ini, tekan butang "Buka portal BICARA" dalam laman permainan.' },
+  { id: 'latihan', i: '🎮', c: '#1fd18a', t: 'Latihan dan Kuiz', d: 'Tekan "Main Sekarang" untuk berlatih bertutur dalam permainan BICARA. Permainan dibuka dalam tab baharu. Untuk kembali ke laman web ini, tekan butang "Buka portal BICARA" dalam laman permainan.' },
   { id: 'maklum', i: '💬', c: '#ff8f3a', t: 'Maklum Balas', d: 'Isi nama, kelas, penilaian dan komen anda untuk membantu kami menambah baik BICARA.' },
 ];
 
