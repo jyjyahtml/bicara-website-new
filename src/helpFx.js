@@ -14,12 +14,6 @@ const TIPS_MURID = [
   'Berlatih menyebut ayat dengan kuat, bukan sekadar membaca dalam hati.',
   'Ulang kaji Nota Bertema sebelum bermain di Latihan dan Kuiz.',
 ];
-const TIPS_GURU = [
-  'Gunakan Video Simulasi sebagai set induksi sebelum sesi perbincangan.',
-  'Gunakan Nota Bertema untuk latihan berkumpulan mengikut giliran calon.',
-  'Gunakan Latihan dan Kuiz untuk pentaksiran kendiri murid.',
-];
-
 const CSS = `
 .hp-tab{position:fixed;right:0;top:50%;z-index:900;translate:0 -50%;display:flex;flex-direction:column;align-items:center;gap:6px;
   padding:12px 8px 12px 10px;border:0;border-radius:16px 0 0 16px;cursor:pointer;
@@ -99,8 +93,6 @@ export function setupHelpFx() {
       <ol class="hp-steps">${STEPS.map((s, n) => `<li><button type="button" class="hp-step" data-go="${s.id}" style="--c:${s.c}"><i aria-hidden="true">${s.i}</i><div><b><em>${n + 1}.</em>${s.t}</b><span>${s.d}</span></div></button></li>`).join('')}</ol>
       <h3>💡 Petua untuk murid</h3>
       <ul class="hp-tips">${TIPS_MURID.map((t) => `<li>${t}</li>`).join('')}</ul>
-      <h3>🧑‍🏫 Cadangan untuk guru</h3>
-      <ul class="hp-tips guru">${TIPS_GURU.map((t) => `<li>${t}</li>`).join('')}</ul>
     </div>
     <div class="hp-foot">Tekan mana-mana langkah untuk terus ke halaman tersebut.</div>`;
 
